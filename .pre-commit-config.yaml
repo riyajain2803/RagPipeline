@@ -1,0 +1,45 @@
+repos:
+  # ==========================================
+  # FORMATTERS
+  # ==========================================
+  - repo: https://github.com/psf/black
+    rev: 24.4.2
+    hooks:
+      - id: black
+
+  # ==========================================
+  # LINTING (RUFF - DOES MOST WORK)
+  # ==========================================
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.5.0
+    hooks:
+      - id: ruff
+        args: ["--fix"]
+
+  # ==========================================
+  # BASIC FILE HYGIENE
+  # ==========================================
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-json
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: check-added-large-files
+        args: ["--maxkb=2048"]
+      - id: debug-statements
+
+  # ==========================================
+  # LOCAL CUSTOM CHECKS
+  # ==========================================
+  - repo: local
+    hooks:
+      - id: no-print-statements
+        name: "Disallow print()"
+        entry: print\(
+        language: pygrep
+        types: [python]
+        exclude: ^app/(main|LangchainMain)\.py$

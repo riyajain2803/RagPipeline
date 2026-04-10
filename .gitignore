@@ -1,0 +1,82 @@
+# 🔹 Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 🔹 Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# 🔹 Environment variables (VERY IMPORTANT)
+.env
+.env.*
+*.env
+
+# 🔹 ChromaDB (vector DB storage)
+chroma/
+chroma_db/
+chromadb/
+*.chroma/
+*.chromadb/
+
+# 🔹 Pre-commit
+.pre-commit-config.yaml.cache
+.pre-commit/
+.cache/pre-commit/
+
+# 🔹 Logs
+*.log
+logs/
+log/
+
+# 🔹 VS Code / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 Build / Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 🔹 Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 🔹 Type checking
+.mypy_cache/
+.dmypy.json
+
+# 🔹 Lint caches
+.ruff_cache/
+
+# 🔹 FastAPI / Uvicorn
+*.pid
+*.sock
+
+# 🔹 SQLite / local DB
+*.db
+*.sqlite3
+
+# 🔹 ML / embeddings / models
+models/
+embeddings/
+
+# 🔹 Temporary files
+tmp/
+temp/
+
+# 🔹 Secrets
+secrets.json
+credentials.json
+
+# 🔹 Node (if frontend exists)
